@@ -1,8 +1,9 @@
 # 🎬 Netflix Clone
 
-This project is a **Netflix Clone** built with **HTML5** and **CSS3**:contentReference[oaicite:0]{index=0}:contentReference[oaicite:1]{index=1}.  
+This project is a **Netflix Clone** built with **HTML5** and **CSS3**.  
 It replicates the core layout and design of Netflix, including a hero banner, feature highlights, FAQ section, and footer.  
 The project focuses on practicing **responsive design**, **layout structuring**, and **modern UI styling**.  
+
 
 ---
 
@@ -39,3 +40,4 @@ The project focuses on practicing **responsive design**, **layout structuring**,
 - Developed by **Umut Kaya**
 
 ---
+
